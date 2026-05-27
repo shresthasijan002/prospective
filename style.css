@@ -1,0 +1,44 @@
+/* importing roboto font from google font  */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+#topbar {
+    background-color: #082A4A;
+    font-size: 13px;
+}
+
+/* set font size for the whole body to 15px and font family to roboto */
+body {
+    font-family: "Roboto";
+}
+
+header .nav-link {
+    font-size: 15px;
+    padding: 8px 16px;
+}
+
+h1 {
+    font-size: 56px;
+    font-weight: 600;
+    line-height: 70px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 24px;
+}
+
+/* intro section css  */
+#Welcome h2 {
+    font-size: 38px;
+    font-weight: bold;
+}
+
+#Welcome h3 {
+    font-size: 22px;
+}
+
+#Welcome p {
+    line-height: 24px;
+}
+
+/* pur services  */
